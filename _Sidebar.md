@@ -1,3 +1,4 @@
+## General
 [Home](https://github.com/chatnhook/chatnhook/wiki)   
 [Requirements](https://github.com/chatnhook/chatnhook/wiki/Requirements)
 ## Configuration
