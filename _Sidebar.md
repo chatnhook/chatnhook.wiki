@@ -1,7 +1,7 @@
 [Home](https://github.com/chatnhook/chatnhook/wiki)   
 ## Configuration
 [Setting up the bot](https://github.com/chatnhook/chatnhook/wiki/Setting-up-the-bot)      
-[Adding github webhooks](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Github)   
+[Setting up github](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Github)   
 Adding patreon webhooks   
    
 ## Customization
