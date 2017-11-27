@@ -1,0 +1,1 @@
+Go to [here](https://www.patreon.com/portal/registration/register-webhooks)
