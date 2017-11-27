@@ -1,15 +1,15 @@
-[Home](https://github.com/captainhookbot/captain_hook/wiki)   
+[Home](https://github.com/chatnhook/chatnhook/wiki)   
 ## Configuration
-[Setting up the bot](https://github.com/captainhookbot/captain_hook/wiki/Setting-up-the-bot)      
-[Adding github webhooks](https://github.com/captainhookbot/captain_hook/wiki/Setting-up-Github)   
+[Setting up the bot](https://github.com/chatnhook/chatnhook/wiki/Setting-up-the-bot)      
+[Adding github webhooks](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Github)   
 Adding patreon webhooks   
    
 ## Customization
-[Adding a com](https://github.com/captainhookbot/captain_hook/wiki/Adding-a-comm)   
-[Adding a event](https://github.com/captainhookbot/captain_hook/wiki/Adding-a-event)   
-[Adding a service](https://github.com/captainhookbot/captain_hook/wiki/Adding-a-service)   
-[Adding a telegram command](https://github.com/captainhookbot/captain_hook/wiki/Adding-telegram-command)   
-[Calling custom scripts](https://github.com/captainhookbot/captain_hook/wiki/Calling-custom-scripts)   
+[Adding a com](https://github.com/chatnhook/chatnhook/wiki/Adding-a-comm)   
+[Adding a event](https://github.com/chatnhook/chatnhook/wiki/Adding-a-event)   
+[Adding a service](https://github.com/chatnhook/chatnhook/wiki/Adding-a-service)   
+[Adding a telegram command](https://github.com/chatnhook/chatnhook/wiki/Adding-telegram-command)   
+[Calling custom scripts](https://github.com/chatnhook/chatnhook/wiki/Calling-custom-scripts)   
    
 ## Help
-[Troubleshooting](https://github.com/captainhookbot/captain_hook/wiki/Troubleshooting)  
+[Troubleshooting](https://github.com/chatnhook/chatnhook/wiki/Troubleshooting)  
