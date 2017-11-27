@@ -1,4 +1,5 @@
 [Home](https://github.com/chatnhook/chatnhook/wiki)   
+[Requirements](https://github.com/chatnhook/chatnhook/wiki/Requirements)
 ## Configuration
 [Setting up the bot](https://github.com/chatnhook/chatnhook/wiki/Setting-up-the-bot)      
 [Setting up github](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Github)   
