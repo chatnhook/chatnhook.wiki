@@ -2,7 +2,7 @@
 ## Configuration
 [Setting up the bot](https://github.com/chatnhook/chatnhook/wiki/Setting-up-the-bot)      
 [Setting up github](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Github)   
-Adding patreon webhooks   
+[Setting up patreon](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Patreon)
    
 ## Customization
 [Adding a com](https://github.com/chatnhook/chatnhook/wiki/Adding-a-comm)   
