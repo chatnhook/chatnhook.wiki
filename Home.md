@@ -1,4 +1,4 @@
-Welcome to the captain_hook wiki!
+Welcome to the Chat 'N' Hook wiki!
 
 A **service** represents any web service that sends a webhook.
 
