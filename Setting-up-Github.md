@@ -15,6 +15,8 @@ Make sure to enter it in the config too.
    
 Last and final: **Which events would you like to trigger this webhook?** select all events
 
+Last one, click **Add webhook**
+
 The github config looks like the following:   
 ```yaml
   github:
