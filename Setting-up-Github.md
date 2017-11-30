@@ -28,7 +28,6 @@ The github config looks like the following:
         - python /path/to/script.py
     notify_branches:
       - master
-
     disabled_events: # Allow all but those here
       - create
     notify_events: # Deny all but those here
