@@ -12,6 +12,9 @@
 [CircleCI](https://github.com/chatnhook/chatnhook/wiki/Setting-up-CircleCI)   
 [Scrutinizer](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Scrutinizer)   
    
+
+## Comm Configuration 
+-   
    
 ## Customization
 [Adding a com](https://github.com/chatnhook/chatnhook/wiki/Adding-a-comm)   
