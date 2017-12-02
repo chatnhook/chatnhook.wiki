@@ -11,6 +11,7 @@
 [Slack](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Slack)   
 [CircleCI](https://github.com/chatnhook/chatnhook/wiki/Setting-up-CircleCI)   
 [Scrutinizer](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Scrutinizer)   
+[Codacy](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Codacy)   
    
 
 ## Comm Configuration 
