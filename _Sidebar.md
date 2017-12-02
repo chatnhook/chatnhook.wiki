@@ -10,6 +10,7 @@
 [Docker](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Docker)   
 [Slack](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Slack)   
 [CircleCI](https://github.com/chatnhook/chatnhook/wiki/Setting-up-CircleCI)   
+[TravisCI](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Travis)   
 [Scrutinizer](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Scrutinizer)   
 [Codacy](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Codacy)   
    
