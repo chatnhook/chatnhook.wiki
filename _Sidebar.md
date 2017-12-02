@@ -18,7 +18,8 @@
 ## Comm Configuration 
 [Slack](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Slack-comm)   
 [Discord](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Discord-comm)
-   
+[Mattermost](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Mattermost-comm)   
+      
 ## Customization
 [Adding a com](https://github.com/chatnhook/chatnhook/wiki/Adding-a-comm)   
 [Adding a event](https://github.com/chatnhook/chatnhook/wiki/Adding-a-event)   
