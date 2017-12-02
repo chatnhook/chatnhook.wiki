@@ -13,7 +13,7 @@ Last and final: **Triggers** -> **Choose from a full list of triggers** and sele
 
 Last one, click **Save**
 
-The github config looks like the following:   
+The bitbucket config looks like the following:   
 ```yaml
   bitbucket:
     enabled: true
