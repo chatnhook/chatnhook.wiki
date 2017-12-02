@@ -7,7 +7,7 @@
 [Github](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Github)   
 [Patreon](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Patreon)   
 [Docker](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Docker)   
-[Slack](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Slack)
+[Slack](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Slack)   
 [CircleCI](https://github.com/chatnhook/chatnhook/wiki/Setting-up-CircleCI)   
    
    
