@@ -1,4 +1,3 @@
-## Installation
 Browse to the repository you want to add, and click on settings in the menu.    
    
 In the menu on top, click on **Integrations**
