@@ -5,7 +5,7 @@
 [Setting up the bot](https://github.com/chatnhook/chatnhook/wiki/Setting-up-the-bot)    
 ## Service Configuration     
 [Github](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Github)   
-[BitBucket](https://github.com/chatnhook/chatnhook/wiki/Setting-up-BitBucket)
+[BitBucket](https://github.com/chatnhook/chatnhook/wiki/Setting-up-BitBucket)   
 [Patreon](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Patreon)   
 [Docker](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Docker)   
 [Slack](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Slack)   
