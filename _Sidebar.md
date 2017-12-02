@@ -16,7 +16,7 @@
    
 
 ## Comm Configuration 
-tbd
+[Slack](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Slack-comm)   
    
 ## Customization
 [Adding a com](https://github.com/chatnhook/chatnhook/wiki/Adding-a-comm)   
