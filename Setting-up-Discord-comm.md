@@ -6,4 +6,10 @@
 3. Enter the required information, for example:   
 ![](https://support.discordapp.com/hc/en-us/article_attachments/214526928/GrabURL.png)
 
-You now have your own handy URL / pneumatic tube schoomp-er that you can link to more websites to receive messages from. 
+Use the url in `Webhook URL` for the bot.
+```yaml
+discord:
+  enabled: false
+  hook_url: 'https://discordapp.com/api/webhooks/....../......'
+  bot_name: 'Passman Bot'
+```
