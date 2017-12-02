@@ -1,5 +1,5 @@
 CircleCI supports sending webhooks when your build completes.    
-More information can be found [here](https://circleci.com/docs/1.0/configuration/#notify)
+More information can be found [here](https://circleci.com/docs/1.0/configuration/#notify).   
 Add the following to `circle.yml`
 ```yaml
 notify:
