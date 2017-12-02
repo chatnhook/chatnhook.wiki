@@ -1,11 +1,12 @@
 ## General
 [Home](https://github.com/chatnhook/chatnhook/wiki)   
 [Requirements](https://github.com/chatnhook/chatnhook/wiki/Requirements)
-## Configuration
-[Setting up the bot](https://github.com/chatnhook/chatnhook/wiki/Setting-up-the-bot)      
-[Setting up Github](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Github)   
-[Setting up Patreon](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Patreon)   
-[Setting up Docker](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Docker)   
+##General Configuration
+[Setting up the bot](https://github.com/chatnhook/chatnhook/wiki/Setting-up-the-bot)    
+##Service Configuration  
+[Github](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Github)   
+[Patreon](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Patreon)   
+[Docker](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Docker)   
    
 ## Customization
 [Adding a com](https://github.com/chatnhook/chatnhook/wiki/Adding-a-comm)   
