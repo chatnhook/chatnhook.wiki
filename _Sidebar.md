@@ -8,6 +8,8 @@
 [Patreon](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Patreon)   
 [Docker](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Docker)   
 [Slack](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Slack)
+[CircleCI](https://github.com/chatnhook/chatnhook/wiki/Setting-up-CircleCI)   
+   
    
 ## Customization
 [Adding a com](https://github.com/chatnhook/chatnhook/wiki/Adding-a-comm)   
