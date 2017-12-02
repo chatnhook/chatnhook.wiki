@@ -17,7 +17,7 @@
 
 ## Comm Configuration 
 [Slack](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Slack-comm)   
-[Discord](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Discord-comm)
+[Discord](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Discord-comm)   
 [Mattermost](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Mattermost-comm)   
       
 ## Customization
