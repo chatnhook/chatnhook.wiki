@@ -12,4 +12,5 @@ notify:
 The circleci config looks like the following:
 ```yaml
 circleci:
-  enabled: true```
+  enabled: true
+```
