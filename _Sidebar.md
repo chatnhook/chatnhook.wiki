@@ -4,8 +4,8 @@
 ## Configuration
 [Setting up the bot](https://github.com/chatnhook/chatnhook/wiki/Setting-up-the-bot)      
 [Setting up Github](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Github)   
-[Setting up Patreon](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Patreon)
-[Setting up Docker](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Docker)
+[Setting up Patreon](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Patreon)   
+[Setting up Docker](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Docker)   
    
 ## Customization
 [Adding a com](https://github.com/chatnhook/chatnhook/wiki/Adding-a-comm)   
