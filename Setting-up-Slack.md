@@ -8,4 +8,14 @@ Use the following configuration under **Integration Settings**.
 **Token**: Recommend to use prefilled token.   
    
 The rest is entirely up to you to configure (label, name, picture, etc)
-**Make sure you have `/slack` on the end of your url**
+**Make sure you have `/slack` on the end of your url**   
+   
+The slack config looks like the following:
+```yaml
+slack:
+  enabled: true
+  token: "your_outgoing_hook_token"
+```
+Replace `your_outgoing_hook_token` with the token.
+
+
