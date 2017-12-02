@@ -22,4 +22,4 @@ scrutinizer:
   notify_branches:
     - master
 ```   
-The `token` is used for api communication. You don't need to supply a token, but you will hit the rate limits of bitbucket quite fast.
+
