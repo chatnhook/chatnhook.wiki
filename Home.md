@@ -1,3 +1,5 @@
+![](https://demo.identihub.co/assets/Chat'n'Hook_ICONS_5.png)
+
 Welcome to the Chat 'N' Hook wiki!
 
 A **service** represents any web service that sends a webhook.
