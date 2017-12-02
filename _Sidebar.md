@@ -3,7 +3,7 @@
 [Requirements](https://github.com/chatnhook/chatnhook/wiki/Requirements)   
 ## General Configuration   
 [Setting up the bot](https://github.com/chatnhook/chatnhook/wiki/Setting-up-the-bot)    
-##Service Configuration     
+## Service Configuration     
 [Github](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Github)   
 [Patreon](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Patreon)   
 [Docker](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Docker)   
