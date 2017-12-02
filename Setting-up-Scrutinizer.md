@@ -10,7 +10,7 @@ In this case the `/scrutinizer` tells chat 'n' hook that the webhooks are coming
 
 Last one, click **Add Webhook**
 
-The bitbucket config looks like the following:   
+The scrutinizer config looks like the following:   
 ```yaml
 scrutinizer:
   enabled: true
