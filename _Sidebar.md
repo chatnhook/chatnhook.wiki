@@ -16,7 +16,7 @@
    
 
 ## Comm Configuration 
--   
+tbd
    
 ## Customization
 [Adding a com](https://github.com/chatnhook/chatnhook/wiki/Adding-a-comm)   
