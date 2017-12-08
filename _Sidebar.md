@@ -20,6 +20,7 @@
 [Slack](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Slack-comm)   
 [Discord](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Discord-comm)   
 [Mattermost](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Mattermost-comm)   
+[Telegram]
       
 ## Customization
 [Adding a com](https://github.com/chatnhook/chatnhook/wiki/Adding-a-comm)   
