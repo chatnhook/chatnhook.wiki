@@ -2,8 +2,8 @@ Let's say, for example, you want to add a command called `Foobar`.
    
 Inside the `services/telegram` folder, there is a folder called `commands`.    
 Create a new folder here, called `foobar`.    
-Inside it create a script with the name of the command.    
-So you create `foobar.py` with these contents:   
+Inside the folder `foobar` create 2 files a script with the name of the command and a init file.    
+So for example you create `foobar.py` with the following contents:   
 
 ```python
 # -*- coding: utf-8 -*-
@@ -21,6 +21,8 @@ class FoobarCommand(BaseCommand):
 						  text='Foobar')
 
 ```
+And a file called `__init__.py` wich is empty.
+
 Each command file needs to have 2 functions: **run** and **get_description**.   
 `run()` will be ran when the command is called and `get_description()` is called when the command `/start` is ran.   
  
