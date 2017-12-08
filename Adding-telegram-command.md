@@ -8,7 +8,7 @@ So you create `foobar.py` with these contents:
 ```python
 # -*- coding: utf-8 -*-
 from __future__ import absolute_import
-from captain_hook.services.telegram.commands.base import BaseCommand
+from ..base import BaseCommand
 from time import sleep
 
 
