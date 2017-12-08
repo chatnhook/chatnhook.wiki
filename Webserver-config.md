@@ -40,7 +40,7 @@ server {
 <IfModule mod_ssl.c>
 <VirtualHost *:443>
         #server information
-        ServerName webhook.example.com
+        ServerName your.bot.url
         ServerAdmin webmaster@example.com
 
         ProxyPreserveHost Off
@@ -51,8 +51,8 @@ server {
         CustomLog ${APACHE_LOG_DIR}/access.log combined
 
         #SSL Settings Managed by certbot
-        SSLCertificateFile /etc/letsencrypt/live/chuck.ovh/fullchain.pem
-        SSLCertificateKeyFile /etc/letsencrypt/live/chuck.ovh/privkey.pem
+        SSLCertificateFile /etc/letsencrypt/live/your.bot.url/fullchain.pem
+        SSLCertificateKeyFile /etc/letsencrypt/live/your.bot.url/privkey.pem
         Include /etc/letsencrypt/options-ssl-apache.conf
 </VirtualHost>
 </IfModule>
