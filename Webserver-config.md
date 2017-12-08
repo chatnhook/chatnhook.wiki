@@ -1,7 +1,7 @@
 Generally it's advised to use a reverse proxy in front of the flask application.   
 Below you can find configs for various webservers:
 
-- [Nginx](#NGINX)
+- [Nginx](#nginx)
 
 
 
