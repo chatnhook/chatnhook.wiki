@@ -2,8 +2,7 @@ Generally it's advised to use a reverse proxy in front of the flask application.
 Below you can find configs for various webservers:
 
 - [Nginx](#nginx)
-
-
+- [Apache2](#Apache2)
 
 
 ## NGINX
@@ -36,5 +35,25 @@ server {
 
 }
 ```
+## Apache2
+```
+<IfModule mod_ssl.c>
+<VirtualHost *:443>
+        #server information
+        ServerName webhook.example.com
+        ServerAdmin webmaster@example.com
 
+        ProxyPreserveHost Off
+        ProxyPass / http://127.0.0.1:5000/
+        ProxyPassReverse / http://127.0.0.1:5000/
 
+        ErrorLog ${APACHE_LOG_DIR}/error.log
+        CustomLog ${APACHE_LOG_DIR}/access.log combined
+
+        #SSL Settings Managed by certbot
+        SSLCertificateFile /etc/letsencrypt/live/chuck.ovh/fullchain.pem
+        SSLCertificateKeyFile /etc/letsencrypt/live/chuck.ovh/privkey.pem
+        Include /etc/letsencrypt/options-ssl-apache.conf
+</VirtualHost>
+</IfModule>
+```
