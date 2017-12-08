@@ -6,7 +6,7 @@ Below you can find configs for various webservers:
 
 
 
-# NGINX
+## NGINX
 ```
 server {
         listen 80;
