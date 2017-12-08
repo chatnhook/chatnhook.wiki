@@ -3,6 +3,7 @@
 [Requirements](https://github.com/chatnhook/chatnhook/wiki/Requirements)   
 ## General Configuration   
 [Setting up the bot](https://github.com/chatnhook/chatnhook/wiki/Setting-up-the-bot)    
+[Webserver config](https://github.com/chatnhook/chatnhook/wiki/Webserver-config)   
 ## Service Configuration     
 [Github](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Github)   
 [BitBucket](https://github.com/chatnhook/chatnhook/wiki/Setting-up-BitBucket)   
