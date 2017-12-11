@@ -1,1 +1,4 @@
-tbd
+- Python 2.7 / 3
+- A hostname + valid tld.
+- A reverse proxy (Apache / Nginx)
+- For telegram bots: A valid SSL cert
