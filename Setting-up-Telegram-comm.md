@@ -1,5 +1,3 @@
-## Telegram As Comm.
-
 ## Requirements.
 
 - NewBot with ID
