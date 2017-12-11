@@ -1,2 +1,30 @@
-tbd
-<!-- https://stackoverflow.com/questions/32423837/telegram-bot-how-to-get-a-group-chat-id -->
+## Telegram As Comm.
+
+## Requirements.
+
+- NewBot with ID
+- Channel ID
+
+## Create BOT.
+For this you need to make a Bot with BotFather see [BotFather](https://core.telegram.org/bots#6-botfather).
+If you made the bot you can copy the id Given by botfather and put it between the quotes at token inside config.yml.
+
+## Find Channel ID,
+You need a channel ID of the channel you want the bot to report to [GroupID](https://stackoverflow.com/questions/32423837/telegram-bot-how-to-get-a-group-chat-id)
+
+Or if you did setup of the service Telegram you can use the following command as admin: /channelid
+
+If you found the ID you can copy the id and put it between the quotes at channel inside config.yml.
+## Example Settings.
+
+```Config
+global:
+  bot_url: "https://webhook.example.com"
+comms:
+  telegram:
+    enabled: true
+    token: "000000000:XXXXXXXXXXXXXXXXXXXXXXXX"
+    channel: "-100000000"
+```
+
+
