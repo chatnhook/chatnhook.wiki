@@ -14,7 +14,7 @@
 [TravisCI](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Travis)   
 [Scrutinizer](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Scrutinizer)   
 [Codacy](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Codacy)   
-   
+[Telegram](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Telegram)      
 
 ## Comm Configuration 
 [Slack](https://github.com/chatnhook/chatnhook/wiki/Setting-up-Slack-comm)   
