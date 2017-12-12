@@ -10,7 +10,7 @@ If you made the bot you can copy the id Given by botfather and put it between th
 ## Find Channel ID,
 You need a channel ID of the channel you want the bot to report to, you can find a way to this at [GroupID](https://stackoverflow.com/questions/32423837/telegram-bot-how-to-get-a-group-chat-id)
 
-Or if you did setup of the service Telegram you can use the following command as admin: /channelid
+Or if you did setup of the service Telegram you can use the following command as admin: /chatid
 
 If you found the ID you can copy the id and put it between the quotes at channel inside config.yml.
 ## Example Settings.
