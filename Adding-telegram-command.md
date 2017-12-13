@@ -8,7 +8,7 @@ So for example you create `foobar.py` with the following contents:
 ```python
 # -*- coding: utf-8 -*-
 from __future__ import absolute_import
-from ..base import BaseCommand
+from ...base import BaseCommand
 from time import sleep
 
 
