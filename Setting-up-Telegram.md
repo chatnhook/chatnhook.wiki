@@ -11,7 +11,7 @@ services:
     enabled: true
     server_key: '' # Only when using a custom ssl cert
     server_cert: '' # Only when using a custom ssl cert
-    hostname: 'webhook.mydomain.com'
+    hostname: 'your.bot.url'
     port: 443
     permissions:
         admins:
