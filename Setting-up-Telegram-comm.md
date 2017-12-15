@@ -17,7 +17,7 @@ If you found the ID you can copy the id and put it between the quotes at channel
 
 ```Config
 global:
-  bot_url: "https://webhook.example.com"
+  bot_url: "https://your.bot.url"
 comms:
   telegram:
     enabled: true
