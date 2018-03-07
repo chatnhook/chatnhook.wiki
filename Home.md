@@ -2,4 +2,4 @@
 
 Welcome to the Chat 'N' Hook wiki!
 
-Our docs [have moved!](http://chat-n-hook.readthedocs.io/en/latest/index.html)
+Our docs [have moved!](http://chatnhook.readthedocs.io/en/latest/)
